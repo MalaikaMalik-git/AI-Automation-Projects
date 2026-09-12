@@ -1,0 +1,2514 @@
+{
+  "llm_mode": "real",
+  "current_defaults": {
+    "strong_fit_threshold": 75.0,
+    "manual_review_threshold": 40.0,
+    "correct_count": 7,
+    "total": 8,
+    "per_cv": {
+      "01_ayesha_raza.pdf": {
+        "actual": "Strong Fit",
+        "expected": [
+          "Strong Fit"
+        ],
+        "correct": true
+      },
+      "02_bilal_ahmed.pdf": {
+        "actual": "Strong Fit",
+        "expected": [
+          "Strong Fit"
+        ],
+        "correct": true
+      },
+      "03_sara_khan.pdf": {
+        "actual": "Manual Review",
+        "expected": [
+          "Manual Review"
+        ],
+        "correct": true
+      },
+      "04_hassan_tariq.pdf": {
+        "actual": "Low Match",
+        "expected": [
+          "Low Match"
+        ],
+        "correct": true
+      },
+      "05_fatima_noor.pdf": {
+        "actual": "Low Match",
+        "expected": [
+          "Low Match"
+        ],
+        "correct": true
+      },
+      "06_usman_sheikh.pdf": {
+        "actual": "Low Match",
+        "expected": [
+          "Low Match",
+          "Manual Review"
+        ],
+        "correct": true
+      },
+      "07_zainab_hussain.pdf": {
+        "actual": "Low Match",
+        "expected": [
+          "Low Match",
+          "Manual Review"
+        ],
+        "correct": true
+      },
+      "08_ali_raza_canva.pdf": {
+        "actual": "Manual Review",
+        "expected": [
+          "Strong Fit"
+        ],
+        "correct": false
+      }
+    }
+  },
+  "best": {
+    "strong_fit_threshold": 70.0,
+    "manual_review_threshold": 25.0,
+    "correct_count": 8,
+    "total": 8,
+    "per_cv": {
+      "01_ayesha_raza.pdf": {
+        "actual": "Strong Fit",
+        "expected": [
+          "Strong Fit"
+        ],
+        "correct": true
+      },
+      "02_bilal_ahmed.pdf": {
+        "actual": "Strong Fit",
+        "expected": [
+          "Strong Fit"
+        ],
+        "correct": true
+      },
+      "03_sara_khan.pdf": {
+        "actual": "Manual Review",
+        "expected": [
+          "Manual Review"
+        ],
+        "correct": true
+      },
+      "04_hassan_tariq.pdf": {
+        "actual": "Low Match",
+        "expected": [
+          "Low Match"
+        ],
+        "correct": true
+      },
+      "05_fatima_noor.pdf": {
+        "actual": "Low Match",
+        "expected": [
+          "Low Match"
+        ],
+        "correct": true
+      },
+      "06_usman_sheikh.pdf": {
+        "actual": "Low Match",
+        "expected": [
+          "Low Match",
+          "Manual Review"
+        ],
+        "correct": true
+      },
+      "07_zainab_hussain.pdf": {
+        "actual": "Manual Review",
+        "expected": [
+          "Low Match",
+          "Manual Review"
+        ],
+        "correct": true
+      },
+      "08_ali_raza_canva.pdf": {
+        "actual": "Strong Fit",
+        "expected": [
+          "Strong Fit"
+        ],
+        "correct": true
+      }
+    }
+  },
+  "tied_with_best_count": 10,
+  "all_swept": [
+    {
+      "strong_fit_threshold": 70.0,
+      "manual_review_threshold": 25.0,
+      "correct_count": 8,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 70.0,
+      "manual_review_threshold": 30.0,
+      "correct_count": 8,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 70.0,
+      "manual_review_threshold": 35.0,
+      "correct_count": 8,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 70.0,
+      "manual_review_threshold": 40.0,
+      "correct_count": 8,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 70.0,
+      "manual_review_threshold": 45.0,
+      "correct_count": 8,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 65.0,
+      "manual_review_threshold": 25.0,
+      "correct_count": 8,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 65.0,
+      "manual_review_threshold": 30.0,
+      "correct_count": 8,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 65.0,
+      "manual_review_threshold": 35.0,
+      "correct_count": 8,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 65.0,
+      "manual_review_threshold": 40.0,
+      "correct_count": 8,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 65.0,
+      "manual_review_threshold": 45.0,
+      "correct_count": 8,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 75.0,
+      "manual_review_threshold": 25.0,
+      "correct_count": 7,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": false
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 75.0,
+      "manual_review_threshold": 30.0,
+      "correct_count": 7,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": false
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 75.0,
+      "manual_review_threshold": 35.0,
+      "correct_count": 7,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": false
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 75.0,
+      "manual_review_threshold": 40.0,
+      "correct_count": 7,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": false
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 75.0,
+      "manual_review_threshold": 45.0,
+      "correct_count": 7,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": false
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 70.0,
+      "manual_review_threshold": 50.0,
+      "correct_count": 7,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": false
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 80.0,
+      "manual_review_threshold": 25.0,
+      "correct_count": 7,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": false
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 80.0,
+      "manual_review_threshold": 30.0,
+      "correct_count": 7,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": false
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 80.0,
+      "manual_review_threshold": 35.0,
+      "correct_count": 7,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": false
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 80.0,
+      "manual_review_threshold": 40.0,
+      "correct_count": 7,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": false
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 80.0,
+      "manual_review_threshold": 45.0,
+      "correct_count": 7,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": false
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 65.0,
+      "manual_review_threshold": 50.0,
+      "correct_count": 7,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": false
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 85.0,
+      "manual_review_threshold": 25.0,
+      "correct_count": 7,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": false
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 85.0,
+      "manual_review_threshold": 30.0,
+      "correct_count": 7,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": false
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 85.0,
+      "manual_review_threshold": 35.0,
+      "correct_count": 7,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": false
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 85.0,
+      "manual_review_threshold": 40.0,
+      "correct_count": 7,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": false
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 85.0,
+      "manual_review_threshold": 45.0,
+      "correct_count": 7,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": false
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 90.0,
+      "manual_review_threshold": 25.0,
+      "correct_count": 7,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": false
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 90.0,
+      "manual_review_threshold": 30.0,
+      "correct_count": 7,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": false
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 90.0,
+      "manual_review_threshold": 35.0,
+      "correct_count": 7,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": false
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 90.0,
+      "manual_review_threshold": 40.0,
+      "correct_count": 7,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": false
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 90.0,
+      "manual_review_threshold": 45.0,
+      "correct_count": 7,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": false
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 75.0,
+      "manual_review_threshold": 50.0,
+      "correct_count": 6,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": false
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": false
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 80.0,
+      "manual_review_threshold": 50.0,
+      "correct_count": 6,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": false
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": false
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 85.0,
+      "manual_review_threshold": 50.0,
+      "correct_count": 6,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": false
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": false
+        }
+      }
+    },
+    {
+      "strong_fit_threshold": 90.0,
+      "manual_review_threshold": 50.0,
+      "correct_count": 6,
+      "total": 8,
+      "per_cv": {
+        "01_ayesha_raza.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "02_bilal_ahmed.pdf": {
+          "actual": "Strong Fit",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": true
+        },
+        "03_sara_khan.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Manual Review"
+          ],
+          "correct": false
+        },
+        "04_hassan_tariq.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "05_fatima_noor.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match"
+          ],
+          "correct": true
+        },
+        "06_usman_sheikh.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "07_zainab_hussain.pdf": {
+          "actual": "Low Match",
+          "expected": [
+            "Low Match",
+            "Manual Review"
+          ],
+          "correct": true
+        },
+        "08_ali_raza_canva.pdf": {
+          "actual": "Manual Review",
+          "expected": [
+            "Strong Fit"
+          ],
+          "correct": false
+        }
+      }
+    }
+  ]
+}

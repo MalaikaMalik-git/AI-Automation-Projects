@@ -1,0 +1,20 @@
+[
+  {
+    "source_file": "good_1.pdf",
+    "status": "uploaded",
+    "airtable_record_id": "rec000001",
+    "error": null
+  },
+  {
+    "source_file": "good_2.pdf",
+    "status": "error",
+    "airtable_record_id": null,
+    "error": "simulated permanent failure for good_2.pdf"
+  },
+  {
+    "source_file": "pipeline_error.pdf",
+    "status": "uploaded",
+    "airtable_record_id": "rec000002",
+    "error": null
+  }
+]

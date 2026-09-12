@@ -1,0 +1,1006 @@
+{
+  "llm_mode": "real",
+  "role_title": "Associate AI Engineer",
+  "total": 8,
+  "completed_count": 4,
+  "manual_review_count": 4,
+  "error_count": 0,
+  "pass_count": 7,
+  "fail_count": 1,
+  "batch_wall_clock_seconds": 47.37,
+  "manual_baseline_total_minutes": 9.71,
+  "ai_batch_total_minutes": 0.789,
+  "cv8_two_column_check": {
+    "pdf_text_extracted": true,
+    "status": "completed",
+    "parse_warnings": [],
+    "recommendation": "Manual Review",
+    "note": "pdf_utils.py's word-position-sorted extraction is confirmed fixed if status != 'error' and evidence is non-empty. parse_warnings may still be non-empty here (resume_parser's section-splitting on the interleaved two-column layout) \u2014 that is expected Day 4 Session 3 hardening territory, not a regression in the PDF-extraction fix itself."
+  },
+  "rows": [
+    {
+      "cv_filename": "01_ayesha_raza.pdf",
+      "candidate_name": "Ayesha Raza",
+      "status": "completed",
+      "expected_outcome": "Strong Fit",
+      "actual_recommendation": "Strong Fit",
+      "score": 94.1,
+      "pass": true,
+      "processing_status": "completed",
+      "retry_count": 0,
+      "used_manual_review_fallback": false,
+      "parse_warnings": [],
+      "error": null,
+      "processing_time_seconds": 16.59,
+      "evidence_nonempty": true,
+      "evidence": [
+        {
+          "criterion_text": "Bachelor's degree in Computer Science, Data Science, or a related field (or equivalent practical experience)",
+          "category": "required",
+          "critical": false,
+          "level": "Strong",
+          "evidence_quote": "B.S. Computer Science, Lakeshore University",
+          "rationale": "Candidate holds a Bachelor's degree in Computer Science, directly satisfying this requirement."
+        },
+        {
+          "criterion_text": "1-3 years of professional software engineering or applied ML experience (internships count)",
+          "category": "required",
+          "critical": false,
+          "level": "Strong",
+          "evidence_quote": "AI Engineer at Novalta Labs (08/2023\u2013Present) ... Software Engineer Intern at Kestrel Systems (01/2023\u201307/2023)",
+          "rationale": "Candidate has approximately 1.5+ years of professional AI/software engineering experience including a full-time role and a qualifying internship."
+        },
+        {
+          "criterion_text": "Strong proficiency in Python",
+          "category": "required",
+          "critical": false,
+          "level": "Strong",
+          "evidence_quote": "Built and consumed REST APIs in Python (Flask) for an internal analytics dashboard ... shipped it behind a FastAPI service handling ~5K requests/day",
+          "rationale": "Python is demonstrated consistently across production roles in both the internship and full-time position, not merely listed as a skill."
+        },
+        {
+          "criterion_text": "Hands-on experience with at least one deep learning framework (PyTorch or TensorFlow)",
+          "category": "required",
+          "critical": false,
+          "level": "Strong",
+          "evidence_quote": "Fine-tuned a small transformer model with PyTorch for a document-classification task; shipped it behind a FastAPI service handling ~5K requests/day",
+          "rationale": "Candidate demonstrates hands-on, production-level use of PyTorch with a shipped model serving real traffic."
+        },
+        {
+          "criterion_text": "Direct, hands-on experience working with LLM APIs (e.g. OpenAI, Anthropic) or fine-tuning transformer-based models \u2014 production or substantial project work, not coursework alone",
+          "category": "required",
+          "critical": true,
+          "level": "Strong",
+          "evidence_quote": "Built a retrieval-augmented generation (RAG) pipeline over internal docs using the OpenAI API and a Pinecone vector store ... Fine-tuned a small transformer model with PyTorch for a document-classification task",
+          "rationale": "Candidate demonstrates direct, production-level use of LLM APIs (OpenAI) and transformer fine-tuning in a shipped, measurably impactful work context."
+        },
+        {
+          "criterion_text": "Experience designing or consuming REST APIs",
+          "category": "required",
+          "critical": false,
+          "level": "Strong",
+          "evidence_quote": "Built and consumed REST APIs in Python (Flask) for an internal analytics dashboard used by 3 teams",
+          "rationale": "Candidate has explicit professional experience both building and consuming REST APIs in a production context during their internship."
+        },
+        {
+          "criterion_text": "Experience building retrieval-augmented generation (RAG) pipelines or working with vector databases",
+          "category": "preferred",
+          "critical": false,
+          "level": "Strong",
+          "evidence_quote": "Built a retrieval-augmented generation (RAG) pipeline over internal docs using the OpenAI API and a Pinecone vector store, cutting support-ticket resolution time by 30%",
+          "rationale": "Candidate built a production RAG pipeline with a vector database (Pinecone), with a measurable business outcome, fully satisfying this preferred requirement."
+        },
+        {
+          "criterion_text": "Experience with a cloud platform (AWS, GCP, or Azure)",
+          "category": "preferred",
+          "critical": false,
+          "level": "Strong",
+          "evidence_quote": "deployed to AWS ECS ... AWS (ECS, S3)",
+          "rationale": "Candidate has direct, production-level experience deploying to AWS, specifically ECS, in their full-time role."
+        },
+        {
+          "criterion_text": "Familiarity with containerization (Docker)",
+          "category": "preferred",
+          "critical": false,
+          "level": "Strong",
+          "evidence_quote": "Containerized services with Docker ... Dockerized, deployed on AWS ECS",
+          "rationale": "Candidate demonstrates production use of Docker for containerizing and deploying services, going well beyond mere familiarity."
+        },
+        {
+          "criterion_text": "Exposure to CI/CD pipelines",
+          "category": "preferred",
+          "critical": false,
+          "level": "Strong",
+          "evidence_quote": "set up CI with GitHub Actions",
+          "rationale": "Candidate directly set up CI pipelines using GitHub Actions in their professional role, satisfying this preferred exposure requirement."
+        },
+        {
+          "criterion_text": "Open-source contributions related to ML/AI",
+          "category": "bonus",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No mention of open-source contributions related to ML/AI anywhere in the resume."
+        },
+        {
+          "criterion_text": "Published technical writing (blog posts, papers) on AI/ML topics",
+          "category": "bonus",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No mention of published technical writing, blog posts, or papers on AI/ML topics anywhere in the resume."
+        },
+        {
+          "criterion_text": "Experience with MLOps tooling (e.g. MLflow, Weights & Biases)",
+          "category": "bonus",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No mention of MLOps tooling such as MLflow or Weights & Biases anywhere in the resume."
+        }
+      ]
+    },
+    {
+      "cv_filename": "02_bilal_ahmed.pdf",
+      "candidate_name": "Bilal Ahmed",
+      "status": "completed",
+      "expected_outcome": "Strong Fit",
+      "actual_recommendation": "Strong Fit",
+      "score": 97.1,
+      "pass": true,
+      "processing_status": "completed",
+      "retry_count": 0,
+      "used_manual_review_fallback": false,
+      "parse_warnings": [],
+      "error": null,
+      "processing_time_seconds": 16.3,
+      "evidence_nonempty": true,
+      "evidence": [
+        {
+          "criterion_text": "Bachelor's degree in Computer Science, Data Science, or a related field (or equivalent practical experience)",
+          "category": "required",
+          "critical": false,
+          "level": "Strong",
+          "evidence_quote": "B.S. Computer Science, Harrow Institute of Technology",
+          "rationale": "Candidate holds a Bachelor's degree in Computer Science, directly satisfying the degree requirement."
+        },
+        {
+          "criterion_text": "1-3 years of professional software engineering or applied ML experience (internships count)",
+          "category": "required",
+          "critical": false,
+          "level": "Strong",
+          "evidence_quote": "ML Engineer at Driftwood AI (06/2022\u2013Present)",
+          "rationale": "Candidate has over two years of professional ML engineering experience at Driftwood AI, well within the 1\u20133 year range."
+        },
+        {
+          "criterion_text": "Strong proficiency in Python",
+          "category": "required",
+          "critical": false,
+          "level": "Strong",
+          "evidence_quote": "Python",
+          "rationale": "Python is listed as a skill and is corroborated by substantive production ML engineering work across multiple projects and roles, making a keyword-only concern moot here."
+        },
+        {
+          "criterion_text": "Hands-on experience with at least one deep learning framework (PyTorch or TensorFlow)",
+          "category": "required",
+          "critical": false,
+          "level": "Strong",
+          "evidence_quote": "Trained and evaluated computer-vision models in TensorFlow for a document-parsing feature used in production.",
+          "rationale": "Candidate demonstrates hands-on production use of TensorFlow at Driftwood AI, satisfying the deep learning framework requirement."
+        },
+        {
+          "criterion_text": "Direct, hands-on experience working with LLM APIs (e.g. OpenAI, Anthropic) or fine-tuning transformer-based models \u2014 production or substantial project work, not coursework alone",
+          "category": "required",
+          "critical": true,
+          "level": "Strong",
+          "evidence_quote": "Fine-tuned open-source LLMs (LoRA adapters on Llama-family models) for a customer-support summarization feature, cutting average handling time by 22%.",
+          "rationale": "Candidate directly fine-tuned transformer-based LLMs in a production setting with measurable business impact, meeting the critical LLM hands-on requirement."
+        },
+        {
+          "criterion_text": "Experience designing or consuming REST APIs",
+          "category": "required",
+          "critical": false,
+          "level": "Strong",
+          "evidence_quote": "Built a RAG pipeline using LangChain and a self-hosted vector database, integrated with the product's REST API.",
+          "rationale": "Candidate explicitly integrated with a REST API in production at Driftwood AI, demonstrating direct hands-on REST API experience."
+        },
+        {
+          "criterion_text": "Experience building retrieval-augmented generation (RAG) pipelines or working with vector databases",
+          "category": "preferred",
+          "critical": false,
+          "level": "Strong",
+          "evidence_quote": "Built a RAG pipeline using LangChain and a self-hosted vector database, integrated with the product's REST API.",
+          "rationale": "Candidate built a production RAG pipeline with a self-hosted vector database, directly satisfying this preferred requirement."
+        },
+        {
+          "criterion_text": "Experience with a cloud platform (AWS, GCP, or Azure)",
+          "category": "preferred",
+          "critical": false,
+          "level": "Strong",
+          "evidence_quote": "Deployed services on GCP with Docker",
+          "rationale": "Candidate deployed production services on GCP, demonstrating direct hands-on cloud platform experience."
+        },
+        {
+          "criterion_text": "Familiarity with containerization (Docker)",
+          "category": "preferred",
+          "critical": false,
+          "level": "Strong",
+          "evidence_quote": "Deployed services on GCP with Docker",
+          "rationale": "Candidate used Docker in a production deployment context at Driftwood AI, going beyond mere familiarity."
+        },
+        {
+          "criterion_text": "Exposure to CI/CD pipelines",
+          "category": "preferred",
+          "critical": false,
+          "level": "Strong",
+          "evidence_quote": "contributed CI/CD pipeline improvements adopted team-wide.",
+          "rationale": "Candidate made team-wide CI/CD pipeline contributions in a professional setting, exceeding the 'exposure' bar for this preferred requirement."
+        },
+        {
+          "criterion_text": "Open-source contributions related to ML/AI",
+          "category": "bonus",
+          "critical": false,
+          "level": "Strong",
+          "evidence_quote": "RAG Evaluation Toolkit (Open Source): contributor, 40+ merged PRs, retrieval-quality and hallucination-rate metrics.",
+          "rationale": "Candidate has substantial open-source contributions to an ML/AI project with 40+ merged PRs, directly satisfying this bonus criterion."
+        },
+        {
+          "criterion_text": "Published technical writing (blog posts, papers) on AI/ML topics",
+          "category": "bonus",
+          "critical": false,
+          "level": "Partial",
+          "evidence_quote": "Co-authored an internal technical report on data augmentation for low-resource image classification.",
+          "rationale": "Candidate co-authored a technical report, but it was internal rather than published publicly, so it partially but not fully meets the published technical writing bonus."
+        },
+        {
+          "criterion_text": "Experience with MLOps tooling (e.g. MLflow, Weights & Biases)",
+          "category": "bonus",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No mention of MLOps tooling such as MLflow or Weights & Biases anywhere in the candidate's experience, projects, or skills."
+        }
+      ]
+    },
+    {
+      "cv_filename": "03_sara_khan.pdf",
+      "candidate_name": "Sara Khan",
+      "status": "completed",
+      "expected_outcome": "Manual Review",
+      "actual_recommendation": "Manual Review",
+      "score": 47.1,
+      "pass": true,
+      "processing_status": "completed",
+      "retry_count": 0,
+      "used_manual_review_fallback": false,
+      "parse_warnings": [],
+      "error": null,
+      "processing_time_seconds": 13.14,
+      "evidence_nonempty": true,
+      "evidence": [
+        {
+          "criterion_text": "Bachelor's degree in Computer Science, Data Science, or a related field (or equivalent practical experience)",
+          "category": "required",
+          "critical": false,
+          "level": "Strong",
+          "evidence_quote": "B.S. Computer Science, Fenwick College",
+          "rationale": "Candidate holds a Bachelor's degree in Computer Science, directly meeting this requirement."
+        },
+        {
+          "criterion_text": "1-3 years of professional software engineering or applied ML experience (internships count)",
+          "category": "required",
+          "critical": false,
+          "level": "Partial",
+          "evidence_quote": "Junior Data Scientist at Marrow Analytics (07/2024\u2013Present)",
+          "rationale": "Candidate has professional experience but it appears to be less than one year so far, which is at the low end of the 1\u20133 year range; it does count as real professional experience, but the duration is limited."
+        },
+        {
+          "criterion_text": "Strong proficiency in Python",
+          "category": "required",
+          "critical": false,
+          "level": "Strong",
+          "evidence_quote": "Wrote data-cleaning and feature-engineering scripts in Python and pandas",
+          "rationale": "Python is used in a professional context at Marrow Analytics for substantive data engineering work, not just listed as a keyword."
+        },
+        {
+          "criterion_text": "Hands-on experience with at least one deep learning framework (PyTorch or TensorFlow)",
+          "category": "required",
+          "critical": false,
+          "level": "Strong",
+          "evidence_quote": "Built a customer-churn classification model using PyTorch and scikit-learn",
+          "rationale": "PyTorch was used in a real professional role to build a production-level classification model, meeting the hands-on deep learning framework requirement."
+        },
+        {
+          "criterion_text": "Direct, hands-on experience working with LLM APIs (e.g. OpenAI, Anthropic) or fine-tuning transformer-based models \u2014 production or substantial project work, not coursework alone",
+          "category": "required",
+          "critical": true,
+          "level": "Partial",
+          "evidence_quote": "Used the OpenAI API in a university class project to summarize survey responses (academic project, not deployed to production)",
+          "rationale": "The only LLM API experience is explicitly described as a class project with no production deployment, which the grounding rules classify as Partial at most for a requirement explicitly calling for production or substantial project work."
+        },
+        {
+          "criterion_text": "Experience designing or consuming REST APIs",
+          "category": "required",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No mention of designing or consuming REST APIs appears anywhere in the candidate's experience, projects, or skills."
+        },
+        {
+          "criterion_text": "Experience building retrieval-augmented generation (RAG) pipelines or working with vector databases",
+          "category": "preferred",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No evidence of RAG pipelines or vector database experience appears anywhere in the candidate's resume; the Survey Summarizer project explicitly notes 'no fine-tuning or RAG.'"
+        },
+        {
+          "criterion_text": "Experience with a cloud platform (AWS, GCP, or Azure)",
+          "category": "preferred",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No cloud platform experience (AWS, GCP, or Azure) is mentioned anywhere on the resume."
+        },
+        {
+          "criterion_text": "Familiarity with containerization (Docker)",
+          "category": "preferred",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "Docker or any other containerization technology is not mentioned anywhere on the resume."
+        },
+        {
+          "criterion_text": "Exposure to CI/CD pipelines",
+          "category": "preferred",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No mention of CI/CD pipelines or related tooling appears anywhere on the resume."
+        },
+        {
+          "criterion_text": "Open-source contributions related to ML/AI",
+          "category": "bonus",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No open-source contributions related to ML/AI are mentioned anywhere on the resume."
+        },
+        {
+          "criterion_text": "Published technical writing (blog posts, papers) on AI/ML topics",
+          "category": "bonus",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No published technical writing such as blog posts or papers is mentioned anywhere on the resume."
+        },
+        {
+          "criterion_text": "Experience with MLOps tooling (e.g. MLflow, Weights & Biases)",
+          "category": "bonus",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No MLOps tooling such as MLflow or Weights & Biases is mentioned anywhere on the resume."
+        }
+      ]
+    },
+    {
+      "cv_filename": "04_hassan_tariq.pdf",
+      "candidate_name": "Hassan Tariq",
+      "status": "manual_review_required",
+      "expected_outcome": "Low Match",
+      "actual_recommendation": "Low Match",
+      "score": 5.9,
+      "pass": true,
+      "processing_status": "manual_review_required",
+      "retry_count": 0,
+      "used_manual_review_fallback": false,
+      "parse_warnings": [
+        "No KEY PROJECTS/PROJECTS section detected."
+      ],
+      "error": null,
+      "processing_time_seconds": 10.55,
+      "evidence_nonempty": true,
+      "evidence": [
+        {
+          "criterion_text": "Bachelor's degree in Computer Science, Data Science, or a related field (or equivalent practical experience)",
+          "category": "required",
+          "critical": false,
+          "level": "Partial",
+          "evidence_quote": "B.B.A. Marketing, Coastal State University",
+          "rationale": "Candidate holds a bachelor's degree but in Marketing, not Computer Science, Data Science, or a directly related field; no equivalent practical experience in tech is demonstrated."
+        },
+        {
+          "criterion_text": "1-3 years of professional software engineering or applied ML experience (internships count)",
+          "category": "required",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "All professional experience is in digital marketing; there is no software engineering or applied ML experience, including internships."
+        },
+        {
+          "criterion_text": "Strong proficiency in Python",
+          "category": "required",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "Python does not appear anywhere in the candidate's skills, experience, or projects."
+        },
+        {
+          "criterion_text": "Hands-on experience with at least one deep learning framework (PyTorch or TensorFlow)",
+          "category": "required",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No mention of PyTorch, TensorFlow, or any deep learning framework anywhere on the resume."
+        },
+        {
+          "criterion_text": "Direct, hands-on experience working with LLM APIs (e.g. OpenAI, Anthropic) or fine-tuning transformer-based models \u2014 production or substantial project work, not coursework alone",
+          "category": "required",
+          "critical": true,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "There is no evidence of any LLM API usage, transformer model fine-tuning, or AI/ML work of any kind."
+        },
+        {
+          "criterion_text": "Experience designing or consuming REST APIs",
+          "category": "required",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No mention of REST APIs or any API design or consumption anywhere on the resume."
+        },
+        {
+          "criterion_text": "Experience building retrieval-augmented generation (RAG) pipelines or working with vector databases",
+          "category": "preferred",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No evidence of RAG pipelines, vector databases, or related retrieval technologies."
+        },
+        {
+          "criterion_text": "Experience with a cloud platform (AWS, GCP, or Azure)",
+          "category": "preferred",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No mention of AWS, GCP, Azure, or any cloud platform experience."
+        },
+        {
+          "criterion_text": "Familiarity with containerization (Docker)",
+          "category": "preferred",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "Docker or any containerization technology is not referenced anywhere on the resume."
+        },
+        {
+          "criterion_text": "Exposure to CI/CD pipelines",
+          "category": "preferred",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No mention of CI/CD pipelines or any related DevOps tooling."
+        },
+        {
+          "criterion_text": "Open-source contributions related to ML/AI",
+          "category": "bonus",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No open-source contributions of any kind are mentioned, let alone ML/AI-related ones."
+        },
+        {
+          "criterion_text": "Published technical writing (blog posts, papers) on AI/ML topics",
+          "category": "bonus",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No technical writing, blog posts, or papers on AI/ML topics are referenced."
+        },
+        {
+          "criterion_text": "Experience with MLOps tooling (e.g. MLflow, Weights & Biases)",
+          "category": "bonus",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No MLOps tooling such as MLflow or Weights & Biases is mentioned anywhere on the resume."
+        }
+      ]
+    },
+    {
+      "cv_filename": "05_fatima_noor.pdf",
+      "candidate_name": "Fatima Noor",
+      "status": "manual_review_required",
+      "expected_outcome": "Low Match",
+      "actual_recommendation": "Low Match",
+      "score": 11.8,
+      "pass": true,
+      "processing_status": "manual_review_required",
+      "retry_count": 0,
+      "used_manual_review_fallback": false,
+      "parse_warnings": [
+        "No KEY PROJECTS/PROJECTS section detected."
+      ],
+      "error": null,
+      "processing_time_seconds": 13.66,
+      "evidence_nonempty": true,
+      "evidence": [
+        {
+          "criterion_text": "Bachelor's degree in Computer Science, Data Science, or a related field (or equivalent practical experience)",
+          "category": "required",
+          "critical": false,
+          "level": "Partial",
+          "evidence_quote": "B.S. Mechanical Engineering, Redbridge Polytechnic",
+          "rationale": "Candidate holds a bachelor's degree but in Mechanical Engineering, not Computer Science, Data Science, or a directly related field, and no equivalent practical experience is demonstrated."
+        },
+        {
+          "criterion_text": "1-3 years of professional software engineering or applied ML experience (internships count)",
+          "category": "required",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "Candidate's professional experience is entirely in mechanical maintenance engineering with no software engineering or applied ML work; self-study does not constitute professional experience."
+        },
+        {
+          "criterion_text": "Strong proficiency in Python",
+          "category": "required",
+          "critical": false,
+          "level": "Partial",
+          "evidence_quote": "basic Python (self-taught, in progress); Self-studying Python fundamentals in personal time via online tutorials; no professional coding experience yet",
+          "rationale": "Python is listed as a skill and confirmed as self-study in progress, but the candidate explicitly states no professional coding experience, falling well short of strong proficiency."
+        },
+        {
+          "criterion_text": "Hands-on experience with at least one deep learning framework (PyTorch or TensorFlow)",
+          "category": "required",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "There is no mention of PyTorch, TensorFlow, or any deep learning framework anywhere in the resume."
+        },
+        {
+          "criterion_text": "Direct, hands-on experience working with LLM APIs (e.g. OpenAI, Anthropic) or fine-tuning transformer-based models \u2014 production or substantial project work, not coursework alone",
+          "category": "required",
+          "critical": true,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "The only AI-related item is a beginner prompting course; there is no hands-on experience with LLM APIs, fine-tuning, or transformer models in any context."
+        },
+        {
+          "criterion_text": "Experience designing or consuming REST APIs",
+          "category": "required",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No mention of REST APIs, web services, or any API design or consumption anywhere on the resume."
+        },
+        {
+          "criterion_text": "Experience building retrieval-augmented generation (RAG) pipelines or working with vector databases",
+          "category": "preferred",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No mention of RAG pipelines, vector databases, or any retrieval-based systems anywhere on the resume."
+        },
+        {
+          "criterion_text": "Experience with a cloud platform (AWS, GCP, or Azure)",
+          "category": "preferred",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No mention of AWS, GCP, Azure, or any cloud platform anywhere on the resume."
+        },
+        {
+          "criterion_text": "Familiarity with containerization (Docker)",
+          "category": "preferred",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No mention of Docker or any containerization technology anywhere on the resume."
+        },
+        {
+          "criterion_text": "Exposure to CI/CD pipelines",
+          "category": "preferred",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No mention of CI/CD pipelines or any related tooling anywhere on the resume."
+        },
+        {
+          "criterion_text": "Open-source contributions related to ML/AI",
+          "category": "bonus",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No mention of open-source contributions of any kind anywhere on the resume."
+        },
+        {
+          "criterion_text": "Published technical writing (blog posts, papers) on AI/ML topics",
+          "category": "bonus",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No mention of blog posts, papers, or any technical writing on AI/ML topics anywhere on the resume."
+        },
+        {
+          "criterion_text": "Experience with MLOps tooling (e.g. MLflow, Weights & Biases)",
+          "category": "bonus",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No mention of MLflow, Weights & Biases, or any MLOps tooling anywhere on the resume."
+        }
+      ]
+    },
+    {
+      "cv_filename": "06_usman_sheikh.pdf",
+      "candidate_name": "Usman Sheikh",
+      "status": "manual_review_required",
+      "expected_outcome": "Low Match or Manual Review",
+      "actual_recommendation": "Low Match",
+      "score": 18.6,
+      "pass": true,
+      "processing_status": "manual_review_required",
+      "retry_count": 0,
+      "used_manual_review_fallback": false,
+      "parse_warnings": [
+        "No KEY PROJECTS/PROJECTS section detected."
+      ],
+      "error": null,
+      "processing_time_seconds": 13.88,
+      "evidence_nonempty": true,
+      "evidence": [
+        {
+          "criterion_text": "Bachelor's degree in Computer Science, Data Science, or a related field (or equivalent practical experience)",
+          "category": "required",
+          "critical": false,
+          "level": "Partial",
+          "evidence_quote": "B.S. Information Technology, Wexford College",
+          "rationale": "Candidate holds a bachelor's degree but in Information Technology, which is related but not specifically Computer Science or Data Science as listed in the requirement."
+        },
+        {
+          "criterion_text": "1-3 years of professional software engineering or applied ML experience (internships count)",
+          "category": "required",
+          "critical": false,
+          "level": "Partial",
+          "evidence_quote": "AI Associate at Bramble Tech Solutions (04/2023\u2013Present): Worked on various AI-related projects for the company.",
+          "rationale": "The AI Associate role covers roughly 2 years in an AI-related capacity, which fits the time range, but the descriptions are too vague to confirm substantive professional ML engineering experience."
+        },
+        {
+          "criterion_text": "Strong proficiency in Python",
+          "category": "required",
+          "critical": false,
+          "level": "Partial",
+          "evidence_quote": "Python",
+          "rationale": "Python appears in the skills list but no experience entry or project demonstrates actual Python use in any context, so this cannot rise above Partial per grounding rules."
+        },
+        {
+          "criterion_text": "Hands-on experience with at least one deep learning framework (PyTorch or TensorFlow)",
+          "category": "required",
+          "critical": false,
+          "level": "Uncertain",
+          "evidence_quote": "Deep Learning, Machine Learning",
+          "rationale": "Deep learning is listed as a skill but neither PyTorch nor TensorFlow is mentioned anywhere, and no experience or project entry confirms hands-on use of any specific deep learning framework."
+        },
+        {
+          "criterion_text": "Direct, hands-on experience working with LLM APIs (e.g. OpenAI, Anthropic) or fine-tuning transformer-based models \u2014 production or substantial project work, not coursework alone",
+          "category": "required",
+          "critical": true,
+          "level": "Uncertain",
+          "evidence_quote": "LLM, Generative AI, GPT, LangChain",
+          "rationale": "These terms appear in the skills list and GenAI adoption is mentioned in experience, but there is no concrete description of hands-on work with LLM APIs or fine-tuning transformers in any project or production context."
+        },
+        {
+          "criterion_text": "Experience designing or consuming REST APIs",
+          "category": "required",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "There is no mention of REST APIs, API design, or API consumption anywhere in the candidate's experience, projects, or skills."
+        },
+        {
+          "criterion_text": "Experience building retrieval-augmented generation (RAG) pipelines or working with vector databases",
+          "category": "preferred",
+          "critical": false,
+          "level": "Uncertain",
+          "evidence_quote": "RAG, Vector Databases, LangChain",
+          "rationale": "RAG and vector databases appear in the skills list but no experience entry or project describes actually building or using a RAG pipeline or vector database, making it impossible to confirm real hands-on use."
+        },
+        {
+          "criterion_text": "Experience with a cloud platform (AWS, GCP, or Azure)",
+          "category": "preferred",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No mention of AWS, GCP, Azure, or any cloud platform appears anywhere in the candidate's resume."
+        },
+        {
+          "criterion_text": "Familiarity with containerization (Docker)",
+          "category": "preferred",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "Docker or containerization is not mentioned anywhere in the candidate's skills, experience, or projects."
+        },
+        {
+          "criterion_text": "Exposure to CI/CD pipelines",
+          "category": "preferred",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "CI/CD pipelines are not referenced anywhere in the candidate's resume."
+        },
+        {
+          "criterion_text": "Open-source contributions related to ML/AI",
+          "category": "bonus",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No open-source contributions of any kind are mentioned in the candidate's resume."
+        },
+        {
+          "criterion_text": "Published technical writing (blog posts, papers) on AI/ML topics",
+          "category": "bonus",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No technical writing, blog posts, or publications are mentioned anywhere in the candidate's resume."
+        },
+        {
+          "criterion_text": "Experience with MLOps tooling (e.g. MLflow, Weights & Biases)",
+          "category": "bonus",
+          "critical": false,
+          "level": "Partial",
+          "evidence_quote": "MLOps",
+          "rationale": "MLOps appears in the skills list but no specific tooling such as MLflow or Weights & Biases is mentioned, and no experience entry demonstrates actual use of MLOps tools."
+        }
+      ]
+    },
+    {
+      "cv_filename": "07_zainab_hussain.pdf",
+      "candidate_name": "Zainab Hussain",
+      "status": "manual_review_required",
+      "expected_outcome": "Low Match or Manual Review",
+      "actual_recommendation": "Low Match",
+      "score": 35.3,
+      "pass": true,
+      "processing_status": "manual_review_required",
+      "retry_count": 0,
+      "used_manual_review_fallback": false,
+      "parse_warnings": [
+        "No KEY PROJECTS/PROJECTS section detected."
+      ],
+      "error": null,
+      "processing_time_seconds": 10.87,
+      "evidence_nonempty": true,
+      "evidence": [
+        {
+          "criterion_text": "Bachelor's degree in Computer Science, Data Science, or a related field (or equivalent practical experience)",
+          "category": "required",
+          "critical": false,
+          "level": "Strong",
+          "evidence_quote": "B.S. Computer Science, Ashgrove University",
+          "rationale": "Candidate holds a Bachelor's degree in Computer Science, directly satisfying this requirement."
+        },
+        {
+          "criterion_text": "1-3 years of professional software engineering or applied ML experience (internships count)",
+          "category": "required",
+          "critical": false,
+          "level": "Partial",
+          "evidence_quote": "Data Engineer at Millhouse Analytics (05/2023\u2013Present): Built and maintained ETL pipelines using Apache Airflow and Apache Spark",
+          "rationale": "Candidate has ~2 years of professional software/data engineering experience, but the role is data engineering rather than software engineering or applied ML, making it adjacent rather than a direct match."
+        },
+        {
+          "criterion_text": "Strong proficiency in Python",
+          "category": "required",
+          "critical": false,
+          "level": "Strong",
+          "evidence_quote": "Wrote extensive SQL and Python for data transformation and validation",
+          "rationale": "Python is used extensively in a production data engineering context, demonstrating strong proficiency beyond a keyword mention."
+        },
+        {
+          "criterion_text": "Hands-on experience with at least one deep learning framework (PyTorch or TensorFlow)",
+          "category": "required",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No mention of PyTorch, TensorFlow, or any deep learning framework anywhere in the resume."
+        },
+        {
+          "criterion_text": "Direct, hands-on experience working with LLM APIs (e.g. OpenAI, Anthropic) or fine-tuning transformer-based models \u2014 production or substantial project work, not coursework alone",
+          "category": "required",
+          "critical": true,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "There is no evidence of any work with LLM APIs, transformer models, or fine-tuning; the candidate explicitly notes they 'did not build or train models directly.'"
+        },
+        {
+          "criterion_text": "Experience designing or consuming REST APIs",
+          "category": "required",
+          "critical": false,
+          "level": "Uncertain",
+          "evidence_quote": "Collaborated closely with the data science team on data contracts",
+          "rationale": "REST API design or consumption is not mentioned anywhere; data pipeline and ETL work doesn't confirm REST API experience, and the resume is too vague on this point to classify confidently."
+        },
+        {
+          "criterion_text": "Experience building retrieval-augmented generation (RAG) pipelines or working with vector databases",
+          "category": "preferred",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No mention of RAG pipelines, vector databases, or any retrieval-augmented generation work anywhere in the resume."
+        },
+        {
+          "criterion_text": "Experience with a cloud platform (AWS, GCP, or Azure)",
+          "category": "preferred",
+          "critical": false,
+          "level": "Strong",
+          "evidence_quote": "Migrated batch jobs to AWS (S3, Redshift), improving pipeline reliability from 94% to 99.5% success rate",
+          "rationale": "Candidate has hands-on, production-level AWS experience with multiple services, supported by a concrete outcome."
+        },
+        {
+          "criterion_text": "Familiarity with containerization (Docker)",
+          "category": "preferred",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "Docker or any containerization technology is not mentioned anywhere in the resume."
+        },
+        {
+          "criterion_text": "Exposure to CI/CD pipelines",
+          "category": "preferred",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No mention of CI/CD pipelines or related tooling anywhere in the resume."
+        },
+        {
+          "criterion_text": "Open-source contributions related to ML/AI",
+          "category": "bonus",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No open-source contributions of any kind are mentioned in the resume."
+        },
+        {
+          "criterion_text": "Published technical writing (blog posts, papers) on AI/ML topics",
+          "category": "bonus",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No technical writing, blog posts, or publications are mentioned anywhere in the resume."
+        },
+        {
+          "criterion_text": "Experience with MLOps tooling (e.g. MLflow, Weights & Biases)",
+          "category": "bonus",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No MLOps tooling such as MLflow or Weights & Biases is mentioned anywhere in the resume."
+        }
+      ]
+    },
+    {
+      "cv_filename": "08_ali_raza_canva.pdf",
+      "candidate_name": "Ali Raza",
+      "status": "completed",
+      "expected_outcome": "Strong Fit",
+      "actual_recommendation": "Manual Review",
+      "score": 73.5,
+      "pass": false,
+      "processing_status": "completed",
+      "retry_count": 0,
+      "used_manual_review_fallback": false,
+      "parse_warnings": [],
+      "error": null,
+      "processing_time_seconds": 14.33,
+      "evidence_nonempty": true,
+      "evidence": [
+        {
+          "criterion_text": "Bachelor's degree in Computer Science, Data Science, or a related field (or equivalent practical experience)",
+          "category": "required",
+          "critical": false,
+          "level": "Strong",
+          "evidence_quote": "B.S. Computer Science, Milbrook University, 2019 - 2023",
+          "rationale": "Candidate holds a Bachelor's degree in Computer Science, directly satisfying this requirement."
+        },
+        {
+          "criterion_text": "1-3 years of professional software engineering or applied ML experience (internships count)",
+          "category": "required",
+          "critical": false,
+          "level": "Strong",
+          "evidence_quote": "Software Developer - Fennimore Digital ... Jan 2024 - Present",
+          "rationale": "Candidate has approximately 1+ year of professional software engineering experience, which falls within the 1-3 year range and internships are noted to count."
+        },
+        {
+          "criterion_text": "Strong proficiency in Python",
+          "category": "required",
+          "critical": false,
+          "level": "Strong",
+          "evidence_quote": "Working mostly on backend systems in Python. Built a customer support chatbot using the OpenAI API with a FastAPI backend",
+          "rationale": "Python is demonstrated through sustained professional use in production backend systems, not merely listed as a keyword."
+        },
+        {
+          "criterion_text": "Hands-on experience with at least one deep learning framework (PyTorch or TensorFlow)",
+          "category": "required",
+          "critical": false,
+          "level": "Partial",
+          "evidence_quote": "Built a small image classifier using PyTorch as a final-year coursework assignment. Trained on a public dataset; not deployed.",
+          "rationale": "PyTorch use is confirmed but limited to a university coursework project rather than production or substantial independent project work, placing it at Partial per the grounding rules."
+        },
+        {
+          "criterion_text": "Direct, hands-on experience working with LLM APIs (e.g. OpenAI, Anthropic) or fine-tuning transformer-based models \u2014 production or substantial project work, not coursework alone",
+          "category": "required",
+          "critical": true,
+          "level": "Strong",
+          "evidence_quote": "Built a customer support chatbot using the OpenAI API with a FastAPI backend that has been running in production for about six months handling live customer queries",
+          "rationale": "Candidate demonstrates direct, hands-on, production use of an LLM API (OpenAI) in a live system \u2014 precisely what the critical requirement asks for."
+        },
+        {
+          "criterion_text": "Experience designing or consuming REST APIs",
+          "category": "required",
+          "critical": false,
+          "level": "Strong",
+          "evidence_quote": "Built a customer support chatbot using the OpenAI API with a FastAPI backend that has been running in production",
+          "rationale": "Building and running a FastAPI-based backend in production constitutes hands-on experience designing and consuming REST APIs."
+        },
+        {
+          "criterion_text": "Experience building retrieval-augmented generation (RAG) pipelines or working with vector databases",
+          "category": "preferred",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No mention of RAG pipelines or vector databases anywhere in the resume."
+        },
+        {
+          "criterion_text": "Experience with a cloud platform (AWS, GCP, or Azure)",
+          "category": "preferred",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No reference to AWS, GCP, Azure, or any cloud platform appears in the candidate's experience, projects, or skills."
+        },
+        {
+          "criterion_text": "Familiarity with containerization (Docker)",
+          "category": "preferred",
+          "critical": false,
+          "level": "Strong",
+          "evidence_quote": "Containerized the chatbot service with Docker for deployment.",
+          "rationale": "Docker containerization is demonstrated through direct production use in a professional context, not just listed as a skill."
+        },
+        {
+          "criterion_text": "Exposure to CI/CD pipelines",
+          "category": "preferred",
+          "critical": false,
+          "level": "Partial",
+          "evidence_quote": "Collaborate with a small team using Git-based workflows and code review.",
+          "rationale": "Git-based workflows and code review suggest some exposure to collaborative software delivery practices, but no explicit mention of CI/CD pipelines is present."
+        },
+        {
+          "criterion_text": "Open-source contributions related to ML/AI",
+          "category": "bonus",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No open-source contributions related to ML/AI are mentioned anywhere in the resume."
+        },
+        {
+          "criterion_text": "Published technical writing (blog posts, papers) on AI/ML topics",
+          "category": "bonus",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No published technical writing such as blog posts or papers is referenced anywhere in the resume."
+        },
+        {
+          "criterion_text": "Experience with MLOps tooling (e.g. MLflow, Weights & Biases)",
+          "category": "bonus",
+          "critical": false,
+          "level": "Missing",
+          "evidence_quote": null,
+          "rationale": "No MLOps tooling such as MLflow or Weights & Biases is mentioned in the candidate's experience, projects, or skills."
+        }
+      ]
+    }
+  ]
+}

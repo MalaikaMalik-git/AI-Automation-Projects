@@ -1,0 +1,9 @@
+cv_filename,candidate_name,time_spent_minutes,decision,why_this_decision
+01_ayesha_raza.pdf,Ayesha Raza,2.25,Strong Fit,"2+ years of hands-on AI engineering experience, hits the critical LLM-API requirement (OpenAI API + RAG pipeline in production), and covers all required Python/PyTorch/FastAPI skills."
+02_bilal_ahmed.pdf,Bilal Ahmed,1.42,Strong Fit,"Meets every required, preferred, and bonus criterion - LLM fine-tuning, RAG pipeline, cloud deployment, plus open-source contributions and published writing."
+03_sara_khan.pdf,Sara Khan,0.92,Manual Review,"Covers the basic Python/PyTorch requirements, but LLM-API experience is only a one-off class project, not the hands-on production experience the JD's critical requirement asks for."
+04_hassan_tariq.pdf,Hassan Tariq,0.78,Low Match,"Marketing background with no engineering or ML experience at all - wrong field entirely."
+05_fatima_noor.pdf,Fatima Noor,0.73,Low Match,"Mechanical engineer with no professional software or ML experience; only self-study and an online prompting course."
+06_usman_sheikh.pdf,Usman Sheikh,1.53,Manual Review,"Skills list covers nearly every AI buzzword, but the experience section has no concrete projects, tools, or outcomes - can't confirm the critical LLM requirement is genuinely met, so this needs a human look rather than an auto-reject."
+07_zainab_hussain.pdf,Zainab Hussain,1.00,Manual Review,"Strong, well-evidenced data engineering background, but no ML modeling or LLM experience - an adjacent skillset, not a direct match to the critical requirement."
+08_ali_raza_canva.pdf,Ali Raza,1.08,Strong Fit,"Two-column resume format, but reading it directly the experience is real: a production chatbot built with the OpenAI API + FastAPI, plus a PyTorch project - meets the critical requirement."

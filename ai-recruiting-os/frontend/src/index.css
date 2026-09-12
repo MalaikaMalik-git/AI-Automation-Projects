@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  /* Dark case-file palette: a dossier reviewed under desk light, not a
+     dashboard. Surfaces step up in lightness (floor -> card -> input);
+     ink is warm-white, never pure #fff. */
+  --color-paper: #0e1318;
+  --color-paper-raised: #161d24;
+  --color-paper-sunken: #0b0f13;
+  --color-ink: #e7ebee;
+  --color-ink-soft: #8b98a6;
+  --color-line: #262f38;
+
+  /* Ledger blue: the app's one committed accent, brightened for dark
+     surfaces, used for the primary action and focus states. */
+  --color-ledger: #5b8fc4;
+  --color-ledger-hover: #78a4d1;
+  --color-ledger-soft: #17232f;
+
+  /* Outcome colors double as data encoding, not decoration: they match
+     the three recommendation states the backend actually returns.
+     Tuned for contrast on dark surfaces rather than reusing light-mode
+     values at lower opacity. */
+  --color-fit: #5cc4a4;
+  --color-fit-bg: #14261f;
+  --color-review: #dba954;
+  --color-review-bg: #2a2113;
+  --color-miss: #e2857c;
+  --color-miss-bg: #2c1917;
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+/* Tabular figures for anything numeric in a mono context — score
+   columns and byte sizes should line up vertically like a ledger. */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Thin, quiet scrollbar for the results rail — it should recede, not
+   compete with the content it's carrying. */
+.scroll-rail {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-line) transparent;
+}
+.scroll-rail::-webkit-scrollbar {
+  width: 8px;
+}
+.scroll-rail::-webkit-scrollbar-track {
+  background: transparent;
+}
+.scroll-rail::-webkit-scrollbar-thumb {
+  background-color: var(--color-line);
+  border-radius: 999px;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Respect reduced-motion preferences for the one motion moment we use
+   (the results panel's entrance). */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

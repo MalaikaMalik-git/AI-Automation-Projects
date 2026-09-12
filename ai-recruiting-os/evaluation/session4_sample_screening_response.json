@@ -1,0 +1,124 @@
+{
+  "candidate_name": "Ayesha Raza",
+  "role_title": "Associate AI Engineer",
+  "score_result": {
+    "score": 94.1,
+    "strong_count": 10,
+    "partial_count": 0,
+    "missing_count": 3,
+    "uncertain_count": 0,
+    "critical_unmet": false,
+    "has_uncertain": false,
+    "recommendation": "Strong Fit"
+  },
+  "evidence": [
+    {
+      "criterion_text": "Bachelor's degree in Computer Science, Data Science, or a related field (or equivalent practical experience).",
+      "category": "required",
+      "critical": false,
+      "level": "Strong",
+      "evidence_quote": "B.S. Computer Science",
+      "rationale": "test fixture"
+    },
+    {
+      "criterion_text": "1-3 years of professional software engineering or applied ML experience (internships count).",
+      "category": "required",
+      "critical": false,
+      "level": "Strong",
+      "evidence_quote": "AI Engineer Novalta Labs",
+      "rationale": "test fixture"
+    },
+    {
+      "criterion_text": "Strong proficiency in Python.",
+      "category": "required",
+      "critical": false,
+      "level": "Strong",
+      "evidence_quote": "Python",
+      "rationale": "test fixture"
+    },
+    {
+      "criterion_text": "Hands-on experience with at least one deep learning framework (PyTorch or TensorFlow).",
+      "category": "required",
+      "critical": false,
+      "level": "Strong",
+      "evidence_quote": "Fine-tuned a small transformer model with PyTorch for a document-classification task",
+      "rationale": "test fixture"
+    },
+    {
+      "criterion_text": "Direct, hands-on experience working with LLM APIs (e.g. OpenAI, Anthropic) or fine-tuning transformer-based models \u2014 production or substantial project work, not coursework alone.",
+      "category": "required",
+      "critical": true,
+      "level": "Strong",
+      "evidence_quote": "Built a retrieval-augmented generation (RAG) pipeline over internal docs using the OpenAI API",
+      "rationale": "test fixture"
+    },
+    {
+      "criterion_text": "Experience designing or consuming REST APIs.",
+      "category": "required",
+      "critical": false,
+      "level": "Strong",
+      "evidence_quote": "Built and consumed REST APIs in Python (Flask)",
+      "rationale": "test fixture"
+    },
+    {
+      "criterion_text": "Experience building retrieval-augmented generation (RAG) pipelines or working with vector databases.",
+      "category": "preferred",
+      "critical": false,
+      "level": "Strong",
+      "evidence_quote": "a Pinecone vector store",
+      "rationale": "test fixture"
+    },
+    {
+      "criterion_text": "Experience with a cloud platform (AWS, GCP, or Azure).",
+      "category": "preferred",
+      "critical": false,
+      "level": "Strong",
+      "evidence_quote": "deployed to AWS ECS",
+      "rationale": "test fixture"
+    },
+    {
+      "criterion_text": "Familiarity with containerization (Docker).",
+      "category": "preferred",
+      "critical": false,
+      "level": "Strong",
+      "evidence_quote": "Containerized services with Docker",
+      "rationale": "test fixture"
+    },
+    {
+      "criterion_text": "Exposure to CI/CD pipelines.",
+      "category": "preferred",
+      "critical": false,
+      "level": "Strong",
+      "evidence_quote": "set up CI with GitHub Actions",
+      "rationale": "test fixture"
+    },
+    {
+      "criterion_text": "Open-source contributions related to ML/AI.",
+      "category": "bonus",
+      "critical": false,
+      "level": "Missing",
+      "evidence_quote": null,
+      "rationale": "test fixture"
+    },
+    {
+      "criterion_text": "Published technical writing (blog posts, papers) on AI/ML topics.",
+      "category": "bonus",
+      "critical": false,
+      "level": "Missing",
+      "evidence_quote": null,
+      "rationale": "test fixture"
+    },
+    {
+      "criterion_text": "Experience with MLOps tooling (e.g. MLflow, Weights & Biases).",
+      "category": "bonus",
+      "critical": false,
+      "level": "Missing",
+      "evidence_quote": null,
+      "rationale": "test fixture"
+    }
+  ],
+  "processing_status": "completed",
+  "retry_count": 0,
+  "used_manual_review_fallback": false,
+  "parse_warnings": []
+}

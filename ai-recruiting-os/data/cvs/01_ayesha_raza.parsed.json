@@ -1,0 +1,63 @@
+{
+  "name": "Ayesha Raza",
+  "email": "ayesha.raza.dev@example.com",
+  "phone": "+92 300 1234567",
+  "source_file": "/Users/mac/Downloads/ai-recruiting-os-20/data/cvs/01_ayesha_raza.pdf",
+  "skills": [
+    "OpenAI API",
+    "RAG",
+    "Prompt Engineering",
+    "PyTorch",
+    "Fine-tuning basics",
+    "Pinecone",
+    "ChromaDB (working knowledge)",
+    "Python",
+    "FastAPI",
+    "Flask",
+    "Docker",
+    "AWS (ECS, S3)",
+    "Git/GitHub Actions"
+  ],
+  "experience": [
+    {
+      "title": "AI Engineer",
+      "company": "Novalta Labs",
+      "start_date": "08/2023",
+      "end_date": "Present",
+      "location": "Lahore, PK",
+      "bullets": [
+        "Built a retrieval-augmented generation (RAG) pipeline over internal docs using the OpenAI API and a Pinecone vector store, cutting support-ticket resolution time by 30%.",
+        "Fine-tuned a small transformer model with PyTorch for a document-classification task; shipped it behind a FastAPI service handling ~5K requests/day.",
+        "Containerized services with Docker, deployed to AWS ECS, and set up CI with GitHub Actions."
+      ]
+    },
+    {
+      "title": "Software Engineer Intern",
+      "company": "Kestrel Systems",
+      "start_date": "01/2023",
+      "end_date": "07/2023",
+      "location": "Lahore, PK",
+      "bullets": [
+        "Built and consumed REST APIs in Python (Flask) for an internal analytics dashboard used by 3 teams."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Internal Docs RAG Assistant",
+      "description": "ChromaDB + OpenAI API, chunking/embedding tuning for retrieval precision, Streamlit front end."
+    },
+    {
+      "name": "Doc Classifier Service",
+      "description": "PyTorch fine-tune, FastAPI, Dockerized, deployed on AWS ECS with basic monitoring."
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.S. Computer Science",
+      "institution": "Lakeshore University",
+      "dates": "2019 \u2013 2023"
+    }
+  ],
+  "parse_warnings": []
+}

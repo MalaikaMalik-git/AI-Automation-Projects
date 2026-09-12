@@ -1,0 +1,313 @@
+{
+  "role_title": "Associate AI Engineer",
+  "total": 6,
+  "completed_count": 3,
+  "manual_review_count": 2,
+  "error_count": 1,
+  "items": [
+    {
+      "source_file": "01_ayesha_raza.pdf",
+      "status": "completed",
+      "screening": {
+        "candidate_name": "Ayesha Raza",
+        "role_title": "Associate AI Engineer",
+        "score_result": {
+          "score": 100.0,
+          "strong_count": 3,
+          "partial_count": 0,
+          "missing_count": 0,
+          "uncertain_count": 0,
+          "critical_unmet": false,
+          "has_uncertain": false,
+          "recommendation": "Strong Fit"
+        },
+        "evidence": [
+          {
+            "criterion_text": "Scripted requirement 1",
+            "category": "required",
+            "critical": false,
+            "level": "Strong",
+            "evidence_quote": "generic test evidence",
+            "rationale": "scripted fixture"
+          },
+          {
+            "criterion_text": "Scripted requirement 2",
+            "category": "required",
+            "critical": false,
+            "level": "Strong",
+            "evidence_quote": "generic test evidence",
+            "rationale": "scripted fixture"
+          },
+          {
+            "criterion_text": "Scripted requirement 3",
+            "category": "required",
+            "critical": false,
+            "level": "Strong",
+            "evidence_quote": "generic test evidence",
+            "rationale": "scripted fixture"
+          }
+        ],
+        "processing_status": "completed",
+        "retry_count": 0,
+        "used_manual_review_fallback": false,
+        "parse_warnings": []
+      },
+      "error": null
+    },
+    {
+      "source_file": "02_bilal_ahmed.pdf",
+      "status": "completed",
+      "screening": {
+        "candidate_name": "Bilal Ahmed",
+        "role_title": "Associate AI Engineer",
+        "score_result": {
+          "score": 100.0,
+          "strong_count": 3,
+          "partial_count": 0,
+          "missing_count": 0,
+          "uncertain_count": 0,
+          "critical_unmet": false,
+          "has_uncertain": false,
+          "recommendation": "Strong Fit"
+        },
+        "evidence": [
+          {
+            "criterion_text": "Scripted requirement 1",
+            "category": "required",
+            "critical": false,
+            "level": "Strong",
+            "evidence_quote": "generic test evidence",
+            "rationale": "scripted fixture"
+          },
+          {
+            "criterion_text": "Scripted requirement 2",
+            "category": "required",
+            "critical": false,
+            "level": "Strong",
+            "evidence_quote": "generic test evidence",
+            "rationale": "scripted fixture"
+          },
+          {
+            "criterion_text": "Scripted requirement 3",
+            "category": "required",
+            "critical": false,
+            "level": "Strong",
+            "evidence_quote": "generic test evidence",
+            "rationale": "scripted fixture"
+          }
+        ],
+        "processing_status": "completed",
+        "retry_count": 0,
+        "used_manual_review_fallback": false,
+        "parse_warnings": []
+      },
+      "error": null
+    },
+    {
+      "source_file": "03_sara_khan.pdf",
+      "status": "completed",
+      "screening": {
+        "candidate_name": "Sara Khan",
+        "role_title": "Associate AI Engineer",
+        "score_result": {
+          "score": 100.0,
+          "strong_count": 3,
+          "partial_count": 0,
+          "missing_count": 0,
+          "uncertain_count": 0,
+          "critical_unmet": false,
+          "has_uncertain": false,
+          "recommendation": "Strong Fit"
+        },
+        "evidence": [
+          {
+            "criterion_text": "Scripted requirement 1",
+            "category": "required",
+            "critical": false,
+            "level": "Strong",
+            "evidence_quote": "generic test evidence",
+            "rationale": "scripted fixture"
+          },
+          {
+            "criterion_text": "Scripted requirement 2",
+            "category": "required",
+            "critical": false,
+            "level": "Strong",
+            "evidence_quote": "generic test evidence",
+            "rationale": "scripted fixture"
+          },
+          {
+            "criterion_text": "Scripted requirement 3",
+            "category": "required",
+            "critical": false,
+            "level": "Strong",
+            "evidence_quote": "generic test evidence",
+            "rationale": "scripted fixture"
+          }
+        ],
+        "processing_status": "completed",
+        "retry_count": 0,
+        "used_manual_review_fallback": false,
+        "parse_warnings": []
+      },
+      "error": null
+    },
+    {
+      "source_file": "04_hassan_tariq.pdf",
+      "status": "manual_review_required",
+      "screening": {
+        "candidate_name": "Hassan Tariq",
+        "role_title": "Associate AI Engineer",
+        "score_result": {
+          "score": 100.0,
+          "strong_count": 3,
+          "partial_count": 0,
+          "missing_count": 0,
+          "uncertain_count": 0,
+          "critical_unmet": false,
+          "has_uncertain": false,
+          "recommendation": "Strong Fit"
+        },
+        "evidence": [
+          {
+            "criterion_text": "Scripted requirement 1",
+            "category": "required",
+            "critical": false,
+            "level": "Strong",
+            "evidence_quote": "generic test evidence",
+            "rationale": "scripted fixture"
+          },
+          {
+            "criterion_text": "Scripted requirement 2",
+            "category": "required",
+            "critical": false,
+            "level": "Strong",
+            "evidence_quote": "generic test evidence",
+            "rationale": "scripted fixture"
+          },
+          {
+            "criterion_text": "Scripted requirement 3",
+            "category": "required",
+            "critical": false,
+            "level": "Strong",
+            "evidence_quote": "generic test evidence",
+            "rationale": "scripted fixture"
+          }
+        ],
+        "processing_status": "manual_review_required",
+        "retry_count": 0,
+        "used_manual_review_fallback": false,
+        "parse_warnings": [
+          "No KEY PROJECTS/PROJECTS section detected."
+        ]
+      },
+      "error": null
+    },
+    {
+      "source_file": "05_fatima_noor.pdf",
+      "status": "manual_review_required",
+      "screening": {
+        "candidate_name": "Fatima Noor",
+        "role_title": "Associate AI Engineer",
+        "score_result": {
+          "score": 100.0,
+          "strong_count": 3,
+          "partial_count": 0,
+          "missing_count": 0,
+          "uncertain_count": 0,
+          "critical_unmet": false,
+          "has_uncertain": false,
+          "recommendation": "Strong Fit"
+        },
+        "evidence": [
+          {
+            "criterion_text": "Scripted requirement 1",
+            "category": "required",
+            "critical": false,
+            "level": "Strong",
+            "evidence_quote": "generic test evidence",
+            "rationale": "scripted fixture"
+          },
+          {
+            "criterion_text": "Scripted requirement 2",
+            "category": "required",
+            "critical": false,
+            "level": "Strong",
+            "evidence_quote": "generic test evidence",
+            "rationale": "scripted fixture"
+          },
+          {
+            "criterion_text": "Scripted requirement 3",
+            "category": "required",
+            "critical": false,
+            "level": "Strong",
+            "evidence_quote": "generic test evidence",
+            "rationale": "scripted fixture"
+          }
+        ],
+        "processing_status": "manual_review_required",
+        "retry_count": 0,
+        "used_manual_review_fallback": false,
+        "parse_warnings": [
+          "No KEY PROJECTS/PROJECTS section detected."
+        ]
+      },
+      "error": null
+    },
+    {
+      "source_file": "06_broken_not_a_real_pdf.pdf",
+      "status": "error",
+      "screening": null,
+      "error": "PdfminerException: No /Root object! - Is this really a PDF?"
+    }
+  ],
+  "airtable_results": [
+    {
+      "source_file": "01_ayesha_raza.pdf",
+      "status": "uploaded",
+      "airtable_record_id": "recJiPtTPRfB46cjV",
+      "error": null
+    },
+    {
+      "source_file": "02_bilal_ahmed.pdf",
+      "status": "uploaded",
+      "airtable_record_id": "recRZu3OnsZWCzI6W",
+      "error": null
+    },
+    {
+      "source_file": "03_sara_khan.pdf",
+      "status": "uploaded",
+      "airtable_record_id": "recKV2OyzfMiLgPTv",
+      "error": null
+    },
+    {
+      "source_file": "04_hassan_tariq.pdf",
+      "status": "uploaded",
+      "airtable_record_id": "recuBWkn1NzYj03qZ",
+      "error": null
+    },
+    {
+      "source_file": "05_fatima_noor.pdf",
+      "status": "uploaded",
+      "airtable_record_id": "reccVU6CV64ReBCL1",
+      "error": null
+    },
+    {
+      "source_file": "06_broken_not_a_real_pdf.pdf",
+      "status": "uploaded",
+      "airtable_record_id": "recdz084LiAV5TE9p",
+      "error": null
+    }
+  ],
+  "airtable_base_url": "https://airtable.com/appQJHq2ybtDhjn70",
+  "airtable_error": null,
+  "slack": {
+    "status": "sent",
+    "summary_sent": true,
+    "alerts_attempted": 3,
+    "alerts_sent": 3,
+    "error": null
+  },
+  "delivery_path": "not_configured",
+  "delivery_note": null
+}
