@@ -1,0 +1,137 @@
+{
+    "name": "Incident ingest",
+    "nodes": [
+      {
+        "parameters": {
+          "httpMethod": "POST",
+          "path": "alarm",
+          "responseMode": "lastNode",
+          "options": {}
+        },
+        "id": "a1b2c3d4-1111-4111-8111-111111111111",
+        "name": "Alarm webhook",
+        "type": "n8n-nodes-base.webhook",
+        "typeVersion": 2,
+        "position": [260, 300],
+        "webhookId": "sentinel-alarm"
+      },
+      {
+        "parameters": {
+          "method": "POST",
+          "url": "http://api:8000/webhook/cloudwatch",
+          "sendHeaders": true,
+          "headerParameters": {
+            "parameters": [
+              {
+                "name": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "name": "X-Sentinel-Signature",
+                "value": "={{ $json.headers['x-sentinel-signature'] }}"
+              }
+            ]
+          },
+          "sendBody": true,
+          "specifyBody": "json",
+          "jsonBody": "={{ $json.body }}",
+          "options": {}
+        },
+        "id": "a1b2c3d4-2222-4222-8222-222222222222",
+        "name": "Forward to FastAPI",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.2,
+        "position": [520, 300]
+      },
+      {
+        "parameters": {
+          "conditions": {
+            "options": {
+              "caseSensitive": true,
+              "leftValue": "",
+              "typeValidation": "loose"
+            },
+            "conditions": [
+              {
+                "id": "created-is-true",
+                "leftValue": "={{ $json.created }}",
+                "rightValue": "",
+                "operator": {
+                  "type": "boolean",
+                  "operation": "true"
+                }
+              }
+            ],
+            "combinator": "and"
+          },
+          "options": {}
+        },
+        "id": "a1b2c3d4-3333-4333-8333-333333333333",
+        "name": "Created?",
+        "type": "n8n-nodes-base.if",
+        "typeVersion": 2.2,
+        "position": [780, 300]
+      },
+      {
+        "parameters": {
+          "method": "PATCH",
+          "url": "=http://api:8000/incidents/{{ $json.id }}/slack",
+          "sendBody": true,
+          "specifyBody": "json",
+          "jsonBody": "={{ { slack_channel_id: \"C-local-stub\" } }}",
+          "options": {}
+        },
+        "id": "a1b2c3d4-4444-4444-8444-444444444444",
+        "name": "Store stub channel",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.2,
+        "position": [1040, 200]
+      }
+    ],
+    "connections": {
+      "Alarm webhook": {
+        "main": [
+          [
+            {
+              "node": "Forward to FastAPI",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Forward to FastAPI": {
+        "main": [
+          [
+            {
+              "node": "Created?",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Created?": {
+        "main": [
+          [
+            {
+              "node": "Store stub channel",
+              "type": "main",
+              "index": 0
+            }
+          ],
+          []
+        ]
+      }
+    },
+    "pinData": {},
+    "active": false,
+    "settings": {
+      "executionOrder": "v1"
+    },
+    "versionId": "day01-sitting03",
+    "meta": {
+      "templateCredsSetupCompleted": true
+    },
+    "tags": []
+  }
